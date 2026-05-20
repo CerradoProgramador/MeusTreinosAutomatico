@@ -1,0 +1,2 @@
+ALTER TABLE historico_de_exercicios
+RENAME COLUMN descricaoDeTreino TO descricao_de_treino;

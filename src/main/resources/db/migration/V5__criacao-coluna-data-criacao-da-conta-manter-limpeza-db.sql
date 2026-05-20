@@ -1,0 +1,5 @@
+ALTER TABLE usuarios
+ADD COLUMN data_de_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP;
+
+ALTER TABLE usuarios
+ADD COLUMN data_de_nascimento DATE NOT NULL;

@@ -1,0 +1,2 @@
+ALTER TABLE historico_de_exercicios
+MODIFY COLUMN data_de_modificacao DATE NULL;
